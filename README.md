@@ -1,4 +1,6 @@
 ## Hi there 👋
+## I'm a student of SYSU, studying Astronomy during the college life. This is the start of my journey on GitHub. Though I'm working on a simple project related to AGN, what to devote myself to in the future remains a problem to me. Hope that I can find the answer.
+## To step my first step onto GitHub, I am going to upload my college assignments to my repository.
 
 <!--
 **Felltolove/Felltolove** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
