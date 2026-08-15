@@ -30,13 +30,14 @@
 | 项目 | 说明 |
 |------|------|
 | [📝 Homework of Astronomical Observations and Data Analysis](https://github.com/Felltolove/Homework-of-Astronomical-Observations-and-Data-Analysis) | 《天文观测数据与处理》课程作业合集|
-| 🚧 80cm近红外望远镜对AGN的光变监测和分析| 还在进行中的大创项目，尚在整理中|
+| [📝 Desktop Pet](https://github.com/Felltolove/Desktop-Pet) |  AI编写的一个简易小桌宠|
+| 🚧 [80cm近红外望远镜对AGN的光变监测和分析](https://github.com/Felltolove/LightCurve-of-NGC4151)| 还在进行中的大创项目，尚在整理中|
 
 ## 🚀 Currently Learning
 
 - [ ] Python 数据分析（Astropy）
 - [ ] LaTeX 排版与写作
-- [ ] Agent 工作流安排
+- [ ] Agent 工作实现
 
 ## 📬 Contact
 
